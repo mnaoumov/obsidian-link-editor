@@ -23,7 +23,7 @@ caption: Turn Alt + click on and open the link playground
 await require('/demoSetup.ts').prepareAltClickPlayground(app);
 ```
 
-Manual equivalent: turn on **Should open link editor on alt click** in **Settings -> Community plugins ->** `Edit Link Alias`, then open `Materials/01 Edit link alias/Link playground.md`.
+Manual equivalent: turn on **Should open link editor on alt click** in **Settings -> Community plugins ->** `Link Editor`, then open `Materials/01 Edit link alias/Link playground.md`.
 
 1. `Alt` + click one of the playground's links (or one of the links below) - in Reading view, in Live Preview, or in source mode.
 2. The pop-up appears at the link, pre-filled with its target and display text. Edit either field and press **OK**.
@@ -80,7 +80,7 @@ caption: Alt + click opens the link editor again (the default)
 await require('/demoSetup.ts').setAltClickEditing(app, true);
 ```
 
-Manual equivalent: toggle **Should open link editor on alt click** in **Settings -> Community plugins ->** `Edit Link Alias`.
+Manual equivalent: toggle **Should open link editor on alt click** in **Settings -> Community plugins ->** `Link Editor`.
 
 Try things on the scratch note rather than on this one:
 

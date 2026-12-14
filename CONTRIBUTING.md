@@ -4,9 +4,9 @@ Contributions are welcome! Here's how to get started.
 
 ## Filing an issue (for AI agents and humans)
 
-Open issues through the [issue forms](https://github.com/mnaoumov/obsidian-edit-link-alias/issues/new/choose), not as blank issues.
+Open issues through the [issue forms](https://github.com/mnaoumov/obsidian-link-editor/issues/new/choose), not as blank issues.
 
-Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing for you) skips the form, and `gh issue create --template` cannot load an issue form. In that case, open the matching form in [`.github/ISSUE_TEMPLATE/`](https://github.com/mnaoumov/obsidian-edit-link-alias/tree/HEAD/.github/ISSUE_TEMPLATE), copy every field as a `### <label>` heading in the form's order, and fill in each one. Always state the plugin version, the Obsidian version and your operating system.
+Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing for you) skips the form, and `gh issue create --template` cannot load an issue form. In that case, open the matching form in [`.github/ISSUE_TEMPLATE/`](https://github.com/mnaoumov/obsidian-link-editor/tree/HEAD/.github/ISSUE_TEMPLATE), copy every field as a `### <label>` heading in the form's order, and fill in each one. Always state the plugin version, the Obsidian version and your operating system.
 
 ## Prerequisites
 
@@ -16,8 +16,8 @@ Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing 
 ## Setup
 
 ```bash
-git clone https://github.com/mnaoumov/obsidian-edit-link-alias.git
-cd obsidian-edit-link-alias
+git clone https://github.com/mnaoumov/obsidian-link-editor.git
+cd obsidian-link-editor
 npm install
 ```
 

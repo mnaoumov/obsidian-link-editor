@@ -2,9 +2,9 @@
 
 ## Filing an issue (for AI agents and humans)
 
-Open issues through the [issue forms](https://github.com/mnaoumov/obsidian-edit-link-alias/issues/new/choose), not as blank issues.
+Open issues through the [issue forms](https://github.com/mnaoumov/obsidian-link-editor/issues/new/choose), not as blank issues.
 
-Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing for you) skips the form, and `gh issue create --template` cannot load an issue form. In that case, open the matching form in [`.github/ISSUE_TEMPLATE/`](https://github.com/mnaoumov/obsidian-edit-link-alias/tree/HEAD/.github/ISSUE_TEMPLATE), copy every field as a `### <label>` heading in the form's order, and fill in each one. Always state the plugin version, the Obsidian version and your operating system.
+Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing for you) skips the form, and `gh issue create --template` cannot load an issue form. In that case, open the matching form in [`.github/ISSUE_TEMPLATE/`](https://github.com/mnaoumov/obsidian-link-editor/tree/HEAD/.github/ISSUE_TEMPLATE), copy every field as a `### <label>` heading in the form's order, and fill in each one. Always state the plugin version, the Obsidian version and your operating system.
 
 ## Architecture notes
 
@@ -59,9 +59,13 @@ Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing 
   - Occurrence resolution: the editor **caret** + the shared link-at-position lookup in an editing view — the menu events carry no coordinates, so this is the one path that still relies on the caret (see the shared-resolution note above); a source-note scan (`vault.read` + `parseLinks`, `selectItem` to disambiguate multiple matches) in Reading view; the edit is applied via `editor.replaceRange` or `vault.process`.
   - Desktop de-duplication: on desktop a link right-click in the editor fires **both** `editor-menu` and `file-menu`(`link-context-menu`), so `isHandledByEditorMenu()` suppresses both menu items when the editor menu already shows them (desktop + `source` mode + cursor on a link). Mobile never suppresses.
 
+## The plugin name and the id
+
+- **The plugin is named `Link Editor`, formerly `Edit Link Alias` (renamed 2026-12-14), and its id stays `edit-link-alias`.** Installs, settings and hotkeys hang on the id, so everything derived from the id keeps the old words on purpose: the command ids (`edit-link-alias:*`), the `edit-link-alias` popover class, the plugin folder in the demo vault, the `edit-link-alias-demo-vault.zip` asset and the downloads badge query. The display name, the repo `mnaoumov/obsidian-link-editor` and the docs site `https://mnaoumov.dev/obsidian-link-editor/` carry the new one. The command NAMES (`Edit link alias`, `Edit link (URL and alias)`) are features, not the plugin name, and were left alone. `GitHub` redirects the old repo address, so never create a repo named `obsidian-edit-link-alias` again: that ends the redirect.
+
 ## The documentation site
 
-- **`https://mnaoumov.dev/obsidian-edit-link-alias/` is the demo vault, built by `npm run docs:build`** (`@mnaoumov/obsidian-dev-toolkit`'s `buildPluginDocsSite`, configured in `scripts/docs-site-config.ts`). `00 Start.md` is the index and every other root note a guide page, so the README's `More:` and Documentation links point at `guides/<slug>/`, the slug being the note name without its number. Rename a note and those links break.
+- **`https://mnaoumov.dev/obsidian-link-editor/` is the demo vault, built by `npm run docs:build`** (`@mnaoumov/obsidian-dev-toolkit`'s `buildPluginDocsSite`, configured in `scripts/docs-site-config.ts`). `00 Start.md` is the index and every other root note a guide page, so the README's `More:` and Documentation links point at `guides/<slug>/`, the slug being the note name without its number. Rename a note and those links break.
 - **`.github/workflows/build-pages.yml` deploys it** on a published release and on a manual dispatch from `main` (`gh workflow run build-pages.yml --ref main`). Pages takes its source from `GitHub Actions`. The build owns `docs/src/content/docs/index.md`, `guides/`, `vault/`, `docs/public/vault-files/` and `docs/public/og/`, all gitignored.
 - **An image a note shows lives in `Materials/<note>/`, never under `_assets/`**: the site generator skips every `_assets` path, so an embed of one stays a raw path and `astro build` fails with `ImageNotFound`. `_assets/` keeps only the `CodeScript Toolkit` modules.
 
