@@ -7,7 +7,7 @@
 import type { PluginDocsSiteConfig } from '@mnaoumov/obsidian-dev-toolkit/docs-site/plugin-docs-site';
 
 export const DOCS_SITE_CONFIG: PluginDocsSiteConfig = {
-  repo: 'obsidian-edit-link-alias',
+  repo: 'obsidian-link-editor',
   repoHomepage: 'set',
-  title: 'Edit Link Alias'
+  title: 'Link Editor'
 };

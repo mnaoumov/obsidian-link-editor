@@ -55,7 +55,7 @@ export class Plugin extends PluginBase {
       }),
       new OpenBugReportCommandHandler({
         app: this.app,
-        gitHubRepo: 'mnaoumov/obsidian-edit-link-alias',
+        gitHubRepo: 'mnaoumov/obsidian-link-editor',
         pluginId: this.manifest.id
       }),
       new OpenDemoVaultCommandHandler({

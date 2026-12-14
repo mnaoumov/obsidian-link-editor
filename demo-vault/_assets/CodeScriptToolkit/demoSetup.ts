@@ -77,7 +77,7 @@ export async function editLinkOnLine(app: App, marker: string, commandId: string
  * The click itself stays the reader's, since no button can hold a modifier key on their behalf.
  *
  * Manual equivalent: turn on **Should open link editor on alt click** in **Settings -> Community
- * plugins ->** `Edit Link Alias`, then open `Materials/01 Edit link alias/Link playground.md`.
+ * plugins ->** `Link Editor`, then open `Materials/01 Edit link alias/Link playground.md`.
  */
 export async function prepareAltClickPlayground(app: App): Promise<void> {
   await setAltClickEditing(app, true);
@@ -114,7 +114,7 @@ export async function resetLinkPlayground(app: App): Promise<void> {
  * Turns `Alt` + click link editing on or off.
  *
  * Manual equivalent: toggle **Should open link editor on alt click** in **Settings -> Community
- * plugins ->** `Edit Link Alias`.
+ * plugins ->** `Link Editor`.
  */
 export async function setAltClickEditing(app: App, shouldOpenLinkEditorOnAltClick: boolean): Promise<void> {
   await configureCommunityPlugin({ app, pluginId: PLUGIN_ID, settings: { shouldOpenLinkEditorOnAltClick } });

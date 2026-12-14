@@ -5,7 +5,7 @@
   "fundingUrl": "https://www.buymeacoffee.com/mnaoumov",
   "id": "edit-link-alias",
   "isDesktopOnly": false,
-  "name": "Edit Link Alias",
+  "name": "Link Editor",
   "version": "1.7.0",
   "minAppVersion": "1.15.1"
 }
