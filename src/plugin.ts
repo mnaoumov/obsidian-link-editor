@@ -27,6 +27,7 @@ export class Plugin extends PluginBase {
     this.addChild(
       new PluginSettingsTabComponent({
         commandHandlerComponent: this.commandHandlerComponent,
+        gitHubRepo: 'mnaoumov/obsidian-link-editor',
         plugin: this,
         pluginSettingsTab: new PluginSettingsTab({
           plugin: this,
