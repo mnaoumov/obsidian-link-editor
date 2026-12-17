@@ -1,6 +1,12 @@
 # Start here
 
-Welcome to the [Link Editor](https://github.com/mnaoumov/obsidian-link-editor/) demo vault. This plugin adds an `Edit link alias` command that changes the **display text** of the link under your cursor - internal, markdown, or external - without hand-editing the link syntax, plus an `Edit link (URL and alias)` command that edits the target and the display text together. Both are available from the Command Palette, the editor right-click menu, and the link long-press / Reading-view context menu.
+%% docs-site: vault-only %%
+
+Welcome to the [Link Editor](https://github.com/mnaoumov/obsidian-link-editor/) demo vault.
+
+%% docs-site: end %%
+
+**`Link Editor`** adds an `Edit link alias` command that changes the **display text** of the link under your cursor - internal, markdown, or external - without hand-editing the link syntax, plus an `Edit link (URL and alias)` command that edits the target and the display text together. Both are available from the Command Palette, the editor right-click menu, and the link long-press / Reading-view context menu.
 
 Links in a note's **properties** are covered too, written back as YAML values so the block stays valid - see [05 Property links](<./05 Property links.md>).
 
