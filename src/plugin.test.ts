@@ -16,13 +16,17 @@ import {
 } from 'vitest';
 
 // The shared command handler component is now constructed and registered by PluginBase itself, so the mock exposes the registerCommandHandlers spy the base (and the plugin) call at load.
-// The settings tab hands it the command switches through setCommandSwitches.
+// The settings tab hands it the command switches through setCommandSwitches, and subscribes to onMenuCommandsChanged (obsidian-lib 14).
 const { registerCommandHandlers, setCommandSwitches } = vi.hoisted(() => ({ registerCommandHandlers: vi.fn(), setCommandSwitches: vi.fn() }));
 
 vi.mock('@mnaoumov/obsidian-lib/command-handlers/command-handler-component', () => ({
   // eslint-disable-next-line prefer-arrow-callback, func-names -- mock must be constructable with `new` and return a loadable Component exposing registerCommandHandlers.
   CommandHandlerComponent: vi.fn(function (): Component {
-    return Object.assign(new Component(), { registerCommandHandlers, setCommandSwitches });
+    return Object.assign(new Component(), {
+      onMenuCommandsChanged: vi.fn(() => ({ dispose: vi.fn() })),
+      registerCommandHandlers,
+      setCommandSwitches
+    });
   })
 }));
 

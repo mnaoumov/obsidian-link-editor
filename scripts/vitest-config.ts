@@ -1,4 +1,5 @@
 import type { ObsidianPluginVitestConfigContext } from '@mnaoumov/obsidian-dev-toolkit/test-runners/vitest-config';
+import type { ObsidianCdpTransportOptions } from 'obsidian-integration-testing';
 import type { TestProjectConfiguration } from 'vitest/config';
 
 import { defineObsidianPluginVitestConfig } from '@mnaoumov/obsidian-dev-toolkit/test-runners/vitest-config';
@@ -154,9 +155,15 @@ export const config = defineObsidianPluginVitestConfig({
      * `obsidianVersion !== undefined`). This repo has always pinned an unset run to the latest public
      * build, and its issue verifications are recorded against a specific Obsidian, so dropping the
      * fallback would silently change what the desktop suite runs against.
+     *
+     * The toolkit's own transport is spread in, never replaced: on a Linux CI runner it carries
+     * `obsidianInstallerVersion` and `shouldDisableSandbox`, which make the harness download Obsidian
+     * there. Without them the release workflow's desktop suite fails in setup with
+     * `Unable to locate Obsidian executable`.
      */
     context.desktop.environmentOptions = {
       obsidianTransport: {
+        ...(context.desktop.environmentOptions?.['obsidianTransport'] as ObsidianCdpTransportOptions | undefined),
         obsidianVersion: DESKTOP_OBSIDIAN_VERSION,
         type: 'obsidian-cdp'
       }
