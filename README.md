@@ -65,7 +65,7 @@ More: [Alt + click a link to edit it](https://mnaoumov.dev/obsidian-link-editor/
 
 A link in a note's properties is written back through the YAML, so the value stays valid. A link shown in a Base is written to the note in its row.
 
-More: [Property links](https://mnaoumov.dev/obsidian-link-editor/guides/frontmatter-links/)
+More: [Property links](https://mnaoumov.dev/obsidian-link-editor/guides/property-links/)
 
 ## Documentation
 
@@ -74,7 +74,7 @@ More: [Property links](https://mnaoumov.dev/obsidian-link-editor/guides/frontmat
 - [External links](https://mnaoumov.dev/obsidian-link-editor/guides/external-links/): web links, including an address written without `https://`.
 - [Edit link URL and alias](https://mnaoumov.dev/obsidian-link-editor/guides/edit-link-url-and-alias/): the two-field editor and its note and heading suggestions.
 - [Alt + click a link to edit it](https://mnaoumov.dev/obsidian-link-editor/guides/alt-click-a-link-to-edit-it/): the gesture in every view mode, the menu, and its setting.
-- [Property links](https://mnaoumov.dev/obsidian-link-editor/guides/frontmatter-links/): links in properties and in Bases, and what writing them through the YAML changes.
+- [Property links](https://mnaoumov.dev/obsidian-link-editor/guides/property-links/): links in properties and in Bases, and what writing them through the YAML changes.
 - [Debugging](https://mnaoumov.dev/obsidian-lib/guides/debugging/): debug messages for this plugin (id: `edit-link-alias`) are hidden by default.
 - [Changelog](https://github.com/mnaoumov/obsidian-link-editor/blob/HEAD/CHANGELOG.md)
 - [Contributing](https://github.com/mnaoumov/obsidian-link-editor/blob/HEAD/CONTRIBUTING.md)
