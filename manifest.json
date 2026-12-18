@@ -6,6 +6,6 @@
   "id": "edit-link-alias",
   "isDesktopOnly": false,
   "name": "Link Editor",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "minAppVersion": "1.15.1"
 }

@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 1.8.0
+
+This release has 1 new feature and 6 documentation changes. 7 maintenance commits (tests, build, CI, refactoring, dependencies) are not listed.
+
+### New
+
+- rename the plugin to `Link Editor`, formerly `Edit Link Alias`
+
+### Documentation
+
+- **agents:** record the release bump floor and the stale-slug gate failure
+- point the README at the renamed property-links guide
+- keep the demo vault welcome out of the docs site
+- rewrite the README as a landing page
+- add the documentation site and the Alt + click hero film
+- rewrite the plugin description to cover target editing, Alt+click, properties and Bases
+
 ## 1.7.0
 
 This release has 2 new features, 1 fix and 5 documentation changes. 5 maintenance commits (tests, build, CI, refactoring, dependencies) are not listed.
