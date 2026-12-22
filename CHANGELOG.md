@@ -190,7 +190,7 @@ This release has 1 fix.
 
 ### Fixed
 
-- open the link editor on Alt+click in Live Preview and Source mode (#4)
+- open the link editor on Alt+click in Live Preview and Source mode ([#4](https://github.com/mnaoumov/obsidian-link-editor/issues/4))
 
 ## 1.3.0
 
@@ -211,7 +211,7 @@ This release has 2 new features. 6 maintenance commits (tests, build, CI, refact
 ### New
 
 - edit a link by Alt + clicking it, and drop the modal
-- \[FR\] Visual Editing Popover For Links (#2)
+- \[FR\] Visual Editing Popover For Links ([#2](https://github.com/mnaoumov/obsidian-link-editor/issues/2))
 
 ## 1.0.14
 
@@ -219,7 +219,7 @@ This release has 1 new feature. 1 maintenance commit (tests, build, CI, refactor
 
 ### New
 
-- \[FR\] \[Mobile\] edit link alias command in file menu (#3)
+- \[FR\] \[Mobile\] edit link alias command in file menu ([#3](https://github.com/mnaoumov/obsidian-link-editor/issues/3))
 
 ## 1.0.13
 
