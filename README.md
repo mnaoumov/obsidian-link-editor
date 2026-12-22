@@ -4,7 +4,7 @@
 
 Edits a link's display text and target in one pop-up, from a command, the context menu or `Alt` + click, in notes, properties and Bases.
 
-Formerly named `Edit Link Alias`: the plugin id `edit-link-alias`, your settings and your hotkeys stay the same.
+> formerly known as `Edit Link Alias`, see [Rebranding](#rebranding) section for more details
 
 <!-- markdownlint-disable MD033 -->
 
@@ -93,6 +93,18 @@ More: [Property links](https://mnaoumov.dev/obsidian-link-editor/guides/property
 | [`Smart Links and Tags`](https://community.obsidian.md/plugins/smart-links-and-tags) | Dialog for a markdown link's text and URL, from a hover button or a command, with Remove link; paste menu; `@` note mentions; tag picker | Covers part of it: also wikilinks, properties and Reading view; no paste menu, mentions or tags |
 
 Last searched for similar plugins on 2026-11-21.
+
+## Rebranding
+
+This plugin was formerly known as `Edit Link Alias`.
+
+The plugin started as one command that edited a link's alias. It now edits a link's text and target together, in notes, properties and Bases. That's why it got a new name.
+
+However, for the backward compatibility, the previous id `edit-link-alias` is still used internally, so your settings and hotkeys stay the same, and you might find it
+
+- in plugin folder name;
+- in plugin URL;
+- in the [Debugging](https://mnaoumov.dev/obsidian-lib/guides/debugging/) entry under [Documentation](#documentation).
 
 ## Support
 
