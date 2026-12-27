@@ -1,4 +1,3 @@
-import { OpenBugReportCommandHandler } from '@mnaoumov/obsidian-lib/command-handlers/open-bug-report-command-handler';
 import { OpenDemoVaultCommandHandler } from '@mnaoumov/obsidian-lib/command-handlers/open-demo-vault-command-handler';
 import { PluginSettingsComponentBase } from '@mnaoumov/obsidian-lib/components/plugin-settings-component';
 import { PluginSettingsTabComponent } from '@mnaoumov/obsidian-lib/components/plugin-settings-tab-component';
@@ -14,6 +13,10 @@ import { PluginSettingsTab } from './settings/plugin-settings-tab.ts';
 import { PluginSettings } from './settings/plugin-settings.ts';
 
 export class Plugin extends PluginBase {
+  protected override getGitHubRepo(): string {
+    return 'mnaoumov/obsidian-link-editor';
+  }
+
   protected override async onloadImpl(): Promise<void> {
     const dataHandler = new PluginDataHandler(this);
     const pluginSettingsComponent = this.addChild(
@@ -53,11 +56,6 @@ export class Plugin extends PluginBase {
       new EditUrlAndAliasCommandHandler({
         app: this.app,
         pluginNoticeComponent: this.pluginNoticeComponent
-      }),
-      new OpenBugReportCommandHandler({
-        app: this.app,
-        gitHubRepo: 'mnaoumov/obsidian-link-editor',
-        pluginId: this.manifest.id
       }),
       new OpenDemoVaultCommandHandler({
         app: this.app,
