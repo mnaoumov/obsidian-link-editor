@@ -16,14 +16,14 @@ import {
 } from 'vitest';
 
 // The shared command handler component is now constructed and registered by PluginBase itself, so the mock exposes the registerCommandHandlers spy the base (and the plugin) call at load.
-// The settings tab hands it the command switches through setCommandSwitches, and subscribes to onMenuCommandsChanged (obsidian-lib 14).
+// The settings tab hands it the command switches through setCommandSwitches, and subscribes to onCommandsChanged (obsidian-lib 15).
 const { registerCommandHandlers, setCommandSwitches } = vi.hoisted(() => ({ registerCommandHandlers: vi.fn(), setCommandSwitches: vi.fn() }));
 
 vi.mock('@mnaoumov/obsidian-lib/command-handlers/command-handler-component', () => ({
   // eslint-disable-next-line prefer-arrow-callback, func-names -- mock must be constructable with `new` and return a loadable Component exposing registerCommandHandlers.
   CommandHandlerComponent: vi.fn(function (): Component {
     return Object.assign(new Component(), {
-      onMenuCommandsChanged: vi.fn(() => ({ dispose: vi.fn() })),
+      onCommandsChanged: vi.fn(() => ({ dispose: vi.fn() })),
       registerCommandHandlers,
       setCommandSwitches
     });
@@ -70,8 +70,6 @@ vi.mock('./link-menu/link-menu-handler.ts', () => ({
   })
 }));
 
-// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
-import { OpenBugReportCommandHandler } from '@mnaoumov/obsidian-lib/command-handlers/open-bug-report-command-handler';
 // eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { OpenDemoVaultCommandHandler } from '@mnaoumov/obsidian-lib/command-handlers/open-demo-vault-command-handler';
 // eslint-disable-next-line import-x/first -- vi.mock must precede imports.
@@ -148,14 +146,21 @@ beforeEach(() => {
   castTo<AppGlobal>(window).app = app;
 });
 
+interface GitHubRepoHost {
+  readonly getGitHubRepo: () => string;
+}
+
 describe('Plugin', () => {
-  it('should register the edit, edit-url-and-alias, report-bug and open-demo-vault command handlers on the shared command handler component on load', async () => {
+  it('should name its GitHub repository, so the base registers the community commands', () => {
+    expect(castTo<GitHubRepoHost>(Plugin.prototype).getGitHubRepo()).toBe('mnaoumov/obsidian-link-editor');
+  });
+
+  it('should register the edit, edit-url-and-alias and open-demo-vault command handlers on the shared command handler component on load', async () => {
     await createLoadedPlugin();
 
     expect(buildPluginCommandHandlers()).toStrictEqual([
       expect.any(EditCommandHandler),
       expect.any(EditUrlAndAliasCommandHandler),
-      expect.any(OpenBugReportCommandHandler),
       expect.any(OpenDemoVaultCommandHandler)
     ]);
   });
