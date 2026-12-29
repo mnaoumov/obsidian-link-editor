@@ -3,6 +3,8 @@ import type { App } from 'obsidian';
 import { configureCommunityPlugin } from '@mnaoumov/obsidian-lib/community-plugins';
 import { Notice } from 'obsidian';
 
+/* eslint-disable obsidian-dev-toolkit/no-raw-notice -- `showAutoHideNotice()` came with `@mnaoumov/obsidian-lib` 15.3.0, and the released `CodeScript Toolkit` (16.0.0) serves 15.1.0 to this file, so importing it would break every button. */
+
 const PLUGIN_ID = 'edit-link-alias';
 const PLAYGROUND_FOLDER_PATH = 'Materials/01 Edit link alias';
 const PLAYGROUND_NOTE_PATH = `${PLAYGROUND_FOLDER_PATH}/Link playground.md`;
@@ -120,3 +122,5 @@ export async function setAltClickEditing(app: App, shouldOpenLinkEditorOnAltClic
   await configureCommunityPlugin({ app, pluginId: PLUGIN_ID, settings: { shouldOpenLinkEditorOnAltClick } });
   new Notice(shouldOpenLinkEditorOnAltClick ? 'Alt + click now opens the link editor.' : 'Alt + click left alone again.');
 }
+
+/* eslint-enable obsidian-dev-toolkit/no-raw-notice -- Pairs with the disable at the top. */
