@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## 1.9.0
+
+This release has 1 new feature, 3 fixes and 4 documentation changes. 6 maintenance commits (tests, build, CI, refactoring, dependencies) are not listed.
+
+### New
+
+- **commands:** add `Request a feature` and `Start a discussion`
+
+### Fixed
+
+- **settings:** never save the defaults over settings that could not be read
+- **notices:** keep plugin notices until read, close update notice on any button
+- **manifest:** give manifest.json the README's one-line description
+
+### Documentation
+
+- add .env.example with every key of .env
+- **readme:** present the former name the same way as the other renamed plugins
+- **changelog:** link issue references
+- **agents:** record the community directory entry after the rename release
+
 ## 1.8.0
 
 This release has 1 new feature and 6 documentation changes. 7 maintenance commits (tests, build, CI, refactoring, dependencies) are not listed.
