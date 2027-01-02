@@ -6,7 +6,7 @@ The `Edit link (URL and alias)` command opens a small pop-up that lets you edit 
 
 ## Try it
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Open the two-field editor on a playground link
 ---

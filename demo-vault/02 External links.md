@@ -6,7 +6,7 @@
 
 The playground has external links too, and the button places the cursor in the bare one for you:
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Label the bare URL in the playground
 ---

@@ -31,7 +31,7 @@ Writing that value as raw text - the way a link in the note body is written - wo
 
 The link playground carries a `related` property holding a wikilink, so you can experiment there instead of editing this note's own properties:
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Open the link playground (and reset it)
 ---
