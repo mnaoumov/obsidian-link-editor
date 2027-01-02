@@ -16,7 +16,7 @@ The **alias** is the field the pop-up opens on, already selected - changing the 
 
 The click itself has to be yours - a button cannot hold `Alt` for you - but everything around it is one click:
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Turn Alt + click on and open the link playground
 ---
@@ -66,14 +66,14 @@ Right-click a link (or long-press it on mobile) and choose **Edit link (URL and 
 
 Turn it off, `Alt` + click a link and watch nothing happen, then turn it back on:
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Leave Alt + click alone
 ---
 await require('/demoSetup.ts').setAltClickEditing(app, false);
 ```
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Alt + click opens the link editor again (the default)
 ---
@@ -84,7 +84,7 @@ Manual equivalent: toggle **Should open link editor on alt click** in **Settings
 
 Try things on the scratch note rather than on this one:
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Open the link playground (and reset it)
 ---
